@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>MEH</title>
+  <path d="M3 56V30a29 27 0 0 1 58 0v26q0 5-5 5H8q-5 0-5-5Z" fill="#29463a"/>
+  <path d="M4 49q22 10 56 0v7q0 4-5 4H9q-5 0-5-4Z" fill="#604333"/>
+  <path d="M11 51q21 6 42 0" fill="none" stroke="#e5d4b9" stroke-width="1.8"/>
+  <g fill="none" stroke="#faf7ef" stroke-width="3.6" stroke-linejoin="round">
+    <path d="M7 44V20l7 14 7-14v24"/>
+    <path d="M39 21H28v22h11M28 32h9"/>
+    <path d="M46 19v26m11-26v26M46 32h11"/>
+  </g>
+</svg>
